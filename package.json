@@ -1,7 +1,7 @@
 {
   "name": "@deepwhale-cn/dsh-sidebar-compact",
-  "version": "0.1.1",
-  "description": "深鲸侧栏收纳：给侧栏插件列表限高 + 内部滚动，插件多了也不挤掉会话区（纯 CSS，不加入口）",
+  "version": "0.1.2",
+  "description": "深鲸侧栏收纳：插件区固定显示 7 行（含插件/自动化任务），其余在插件区内独立滚动；会话区独立滚动，鼠标在区域内任意位置滚轮即可（纯 CSS + wheel，不加入口）",
   "type": "module",
   "license": "MIT",
   "keywords": [
